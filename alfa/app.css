@@ -63,3 +63,11 @@ dialog.pdf-dialog[open]{display:flex;flex-direction:column}
 button.sheet{min-width:0}.sheet img{min-width:0;max-width:100%}.overview>*{min-width:0}
 
 #test-login{max-width:400px;margin:20px 0;padding-bottom:12px;border-bottom:1px solid var(--line)}#test-login input{display:block;width:100%;font-size:16px;padding:10px;border:1px solid #829cae;border-radius:9px;margin:4px 0 14px}#test-error{color:#962929}
+
+.overview{margin-top:18px}
+#open-model{display:flex;align-items:center;gap:16px;background:var(--navy);color:white;border:0;padding:18px;text-align:left;font-weight:700;font-size:18px;border-radius:13px}
+#open-model svg{color:#78e1df}
+#open-model small{display:block;color:#c3e1ea;font-size:13px;font-weight:400}
+#open-model span:last-child{margin-left:auto;font-size:24px}
+#model-close{font-weight:650;min-height:44px;padding:8px 14px}
+#model-host{flex:1;min-height:0;height:auto;border:0;border-radius:0;padding-bottom:env(safe-area-inset-bottom)}
