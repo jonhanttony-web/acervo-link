@@ -61,3 +61,5 @@ dialog.pdf-dialog[open]{display:flex;flex-direction:column}
 .pdf-dialog #pdf-status{min-height:calc(30px + env(safe-area-inset-bottom));line-height:20px}
 
 button.sheet{min-width:0}.sheet img{min-width:0;max-width:100%}.overview>*{min-width:0}
+
+#test-login{max-width:400px;margin:20px 0;padding-bottom:12px;border-bottom:1px solid var(--line)}#test-login input{display:block;width:100%;font-size:16px;padding:10px;border:1px solid #829cae;border-radius:9px;margin:4px 0 14px}#test-error{color:#962929}
